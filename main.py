@@ -42,7 +42,7 @@ import database
 from config import ADMIN_IDS
 
 # Define admin IDs
-ADMIN_IDS = [7793257011]  # Add your admin IDs here
+ADMIN_IDS = [8050673236]  # Add your admin IDs here
 
 # Helper function to decrypt files
 def decrypt_file_txt(file_path: str) -> str:
@@ -78,15 +78,15 @@ async def show_random_emojis(message):
     return emoji_message
 
 # Inline keyboard for start command
-BUTTONSCONTACT = InlineKeyboardMarkup([[InlineKeyboardButton(text="👨‍💻 Owner", url="https://t.me/mrfrontman001")]])
+BUTTONSCONTACT = InlineKeyboardMarkup([[InlineKeyboardButton(text="👨‍💻 Owner", url="tg://openmessage?user_id=8050673236")]])
 keyboard = InlineKeyboardMarkup(
     [
         [
-            InlineKeyboardButton(text="⌯ FʀᴏɴᴛMᴀɴ | ×͜× |", url="https://t.me/Mrfrontman001"),
+            InlineKeyboardButton(text="⌯ Mr Chouhan ×͜× |", url="tg://openmessage?user_id=8050673236"),
         ],
         [
-            InlineKeyboardButton(text="🪔", callback_data="help_command"),
-            InlineKeyboardButton(text="🦋", callback_data="featuress"),
+            InlineKeyboardButton(text="🦅", callback_data="tg://openmessage?user_id=8050673236"),
+            InlineKeyboardButton(text="🦋", callback_data="tg://openmessage?user_id=8050673236"),
         ],
     ]
 )
@@ -321,7 +321,7 @@ async def start_command(bot: Client, message: Message):
     f"┃ 🦎 ɪ'ᴍ ʏᴏᴜʀ ᴅʀᴍ ᴡɪᴢᴀʀᴅ!\n"
     f"╰━━━━━━━━━━━━━━━━━━━━╯\n\n"
     f"<blockquote expandable>💎 **ꜰᴇᴀᴛᴜʀᴇꜱ ʏᴏᴜ'ʟʟ ʟᴏᴠᴇ:\n\n ➜ 🔓 • ᴀᴜᴛᴏ ᴅʀᴍ ᴅᴇᴄʀʏᴘᴛɪᴏɴ\n ➜ ⚡ • ᴘʀᴇᴍɪᴜᴍ Qᴜᴀʟɪᴛʏ\n ➜ 📚 • ʙᴀᴛᴄʜ ꜱᴜᴘᴘᴏʀᴛ\n ➜ 🚀 • ᴜʟᴛʀᴀ-ꜰᴀꜱᴛ ꜱᴘᴇᴇᴅ**</blockquote> "
-    f" **💰 ₹400 / Week** for Personal Downloader\n\n"
+    f" **💰 ₹500 / Week** for Personal Downloader\n\n"
 )
 
     
@@ -437,7 +437,7 @@ async def check_subscription(message):
                     "╰━━━━━━━━━━━━━━━━━╯\n\n"
                     "╭─────────────────\n"
                     "┣⪼ **📌 𝐏𝐥𝐞𝐚𝐬𝐞 𝐜𝐨𝐧𝐭𝐚𝐜𝐭**\n"
-                    "┣⪼ **👤 @MrFrontMan001**\n"
+                    "┣⪼ **👤 mr chouhan ('tg://openmessage?user_id=8050673236')**\n"
                     "┣⪼ **💫 𝐅𝐨𝐫 𝐒𝐮𝐛𝐬𝐜𝐫𝐢𝐩𝐭𝐢𝐨𝐧**\n"
                     "╰─────────────────"
                 )
@@ -462,7 +462,7 @@ async def check_subscription(message):
                     "╰━━━━━━━━━━━━━━━━━╯\n\n"
                     "╭─────────────────\n"
                     "┣⪼ **📌 𝐏𝐥𝐞𝐚𝐬𝐞 𝐜𝐨𝐧𝐭𝐚𝐜𝐭**\n"
-                    "┣⪼ **👤 @MrFrontMan001**\n"
+                    "┣⪼ **👤 mr chouhan ('tg://openmessage?user_id=8050673236')**\n"
                     "┣⪼ **💫 𝐅𝐨𝐫 𝐀𝐮𝐭𝐡𝐨𝐫𝐢𝐳𝐚𝐭𝐢𝐨𝐧**\n"
                     "╰─────────────────"
                 )
@@ -477,7 +477,7 @@ async def check_subscription(message):
             "╰━━━━━━━━━━━━━━━━━╯\n\n"
             "╭─────────────────\n"
             "┣⪼ **📌 𝐏𝐥𝐞𝐚𝐬𝐞 𝐜𝐨𝐧𝐭𝐚𝐜𝐭**\n"
-            "┣⪼ **👤 @MrFrontMan001**\n"
+            "┣⪼ **👤 mr chouhan ('tg://openmessage?user_id=8050673236')**\n"
             "┣⪼ **💫 𝐅𝐨𝐫 𝐬𝐮𝐩𝐩𝐨𝐫𝐭**\n"
             "╰─────────────────"
         )
@@ -587,7 +587,7 @@ async def txt_handler(bot: Client, m: Message):
     "**┃ 🔻**  `480`  \n"
     "**┃ 🔻**  `720`  \n"
     "**┃ 🔻** `1080`  \n"
-    "**╰━━━⌈ 🤖 By 🂾 ⌯ FʀᴏɴᴛMᴀɴ ⌋━━━╯**"
+    "**╰━━━⌈ 🤖 By 🂾 ⌯ Mr Chouhan 🦅 ⌋━━━╯**"
 )
 
     input2: Message = await bot.listen(editable.chat.id)
@@ -622,7 +622,7 @@ async def txt_handler(bot: Client, m: Message):
     raw_text3 = input3.text
     await input3.delete(True)
     if raw_text3 == '1':
-        CR = '[ ⌯ FʀᴏɴᴛMᴀɴ | ×͜× |](https://t.me/Mrfrontman001)'
+        CR = '[꧁༒☬🦋✨⚔️MR.𝐂𝐡𝐨𝐮𝐡𝐚𝐧⚔️✨🦋☬༒꧂ ](tg://openmessage?user_id=8050673236)'
     else:
         CR = raw_text3
 
@@ -924,7 +924,7 @@ async def txt_handler(bot: Client, m: Message):
                            f"┃ 🖇️ **ᴀᴘɪ ᴜʀʟ**: <a href='{url}'>ᴀᴘɪ ʟɪɴᴋ</a>\n" \
                            f"━━━━━━━━━━━━━━━━━━━━━━━\n" \
                            f"🛑 **sᴇɴᴅ** /stop **ᴛᴏ ᴄᴀɴᴄᴇʟ**\n\n" \
-                           f"╰━━━━━ ✦ 𝐵𝑜𝓉 𝓂𝒶𝒹𝑒 𝒷𝓎 ✦ @MrFrontMan001"
+                           f"╰━━━━━✦𝐵𝑜𝓉 𝓂𝒶𝒹𝑒 𝒷𝓎✦Mr.Chouhan🦅"
 
                     prog = await m.reply_text(Show, disable_web_page_preview=True)
                     try:
@@ -970,7 +970,7 @@ async def txt_handler(bot: Client, m: Message):
                            f"┃ 🖇️ **ᴀᴘɪ ᴜʀʟ**: <a href='{url}'>ᴀᴘɪ ʟɪɴᴋ</a>\n" \
                            f"━━━━━━━━━━━━━━━━━━━━━━━\n" \
                            f"🛑 **sᴇɴᴅ** /stop **ᴛᴏ ᴄᴀɴᴄᴇʟ**\n\n" \
-                           f"**╰━━━━━ ✦ 𝐵𝑜𝓉 𝓂𝒶𝒹𝑒 𝒷𝓎 ✦ @MrFrontMan001**"
+                           f"**╰━━━━━✦𝐵𝑜𝓉 𝓂𝒶𝒹𝑒 𝒷𝓎✦Mr.Chouhan🦅**"
 
                     prog = await m.reply_text(Show, disable_web_page_preview=True)
                     try:
@@ -1016,7 +1016,7 @@ async def txt_handler(bot: Client, m: Message):
                            f"┃ 🖇️ **ᴀᴘɪ ᴜʀʟ**: <a href='{url}'>ᴀᴘɪ ʟɪɴᴋ</a>\n" \
                            f"━━━━━━━━━━━━━━━━━━━━━━━\n" \
                            f"🛑 **sᴇɴᴅ** /stop **ᴛᴏ ᴄᴀɴᴄᴇʟ**\n\n" \
-                           f"╰━━━━━ ✦ 𝐵𝑜𝓉 𝓂𝒶𝒹𝑒 𝒷𝓎 ✦ @MrFrontMan001"
+                           f"╰━━━━━ ✦𝐵𝑜𝓉 𝓂𝒶𝒹𝑒 𝒷𝓎✦Mr.Chouhan🦅"
                     
                     prog = await m.reply_text(Show, disable_web_page_preview=True)
                     try:
